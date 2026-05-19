@@ -1,0 +1,102 @@
+@import url(https://fonts.googleapis.com/css2?family=Varela+Round&display=swap);
+@import url(https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Varela+Round&display=swap);
+body{
+    background-color: antiquewhite;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+nav{
+    font-family: 'Ubuntu', sans-serif;
+}
+nav ul{
+    display: flex;
+    list-style-type: none;
+    background-color: black;
+    height:  120px;
+    color: white;
+    align-items: center;
+}
+.brand img{
+    width: 44px;
+    padding: 0 8px;
+}
+#hii  {
+    display: flex;
+     align-items: center;
+     font-weight: bolder;
+     font-size: 1.3em;
+}
+nav ul li{
+    padding: 0 12px;
+}
+.bottom {
+    align-items: center;
+    position: sticky;
+    background-color: black;
+    color: white;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+#progressBar {
+    width: 80%;
+    align-items: center;
+    cursor: pointer;
+}
+.container{
+    min-height: 450px;
+    color: white;
+    font-family: 'Varela Round', sans-serif;
+    display: flex;
+    margin: 23px 220px;
+    border-radius: 15px;
+    padding: 22px;
+    background-image: url('dj.avif');
+    background-size: cover;
+}
+
+.icons {
+    margin-top: 8px;
+    display: flex;
+}
+.icons i {
+    cursor: pointer;
+}
+.songinfo {
+    margin-top: 34px;;
+}
+.songitems {
+    background-color: lightpink;
+    display: flex;
+    height: 100px;
+    width: 60%;
+    color: black;
+    margin: 12px 0;
+    justify-content: centers;
+    align-items: center;
+    border-radius: 18px;
+}
+.songitems img {
+    width: 80px;
+    margin: 0 12px;
+    border-radius: 44px;
+}
+.time {
+    margin: 0 23px;
+    align-items: center;
+    cursor: pointer;
+}
+.songitems i {
+    margin: 0 32px;
+    cursor: pointer;
+}
+.gift img {
+    opacity: 1;
+    transition: 1 second ease-in-out;
+}
+
+
+
